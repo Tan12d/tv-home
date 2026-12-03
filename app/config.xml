@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget xmlns="http://www.w3.org/ns/widgets" xmlns:tizen="http://tizen.org/ns/widgets" id="http://localhost/TvHome" version="1.0.0" viewmodes="maximized">
+    <tizen:application id="TvHomeApp1.TvHome" package="TvHomeApp1" required_version="6.0"/>
+    <content src="index.html"/>
+    <icon src="icon.png"/>
+    <name>TV Home</name>
+    <!-- weather comes from Open-Meteo -->
+    <access origin="https://api.open-meteo.com" subdomains="false"/>
+    <access origin="https://geocoding-api.open-meteo.com" subdomains="false"/>
+    <access origin="https://air-quality-api.open-meteo.com" subdomains="false"/>
+    <!-- phone remote relay (Supabase Realtime) -->
+    <access origin="https://api.jolpi.ca" subdomains="false"/>
+    <access origin="https://image.tmdb.org" subdomains="false"/>
+    <access origin="https://nbysaadvkviuaakpizaf.supabase.co" subdomains="false"/>
+    <access origin="wss://nbysaadvkviuaakpizaf.supabase.co" subdomains="false"/>
+    <tizen:privilege name="http://tizen.org/privilege/tv.audio"/>
+    <tizen:privilege name="http://tizen.org/privilege/internet"/>
+    <tizen:privilege name="http://tizen.org/privilege/tv.inputdevice"/>
+    <tizen:privilege name="http://tizen.org/privilege/application.info"/>
+    <tizen:privilege name="http://tizen.org/privilege/application.launch"/>
+    <tizen:profile name="tv-samsung"/>
+</widget>

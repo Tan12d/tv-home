@@ -1,0 +1,13 @@
+# Secrets and signing: never publish
+app/lib/secret.js
+author.p12
+.env*
+# Build output (contains a copy of secret.js and the signed package)
+app/.buildResult/
+# Personal files
+originals/
+app/wallpapers/WhatsApp*
+app/music/*.mp3
+.claude/settings.local.json
+# Has its own repo (tv-remote)
+phone/

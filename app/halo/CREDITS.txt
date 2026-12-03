@@ -1,0 +1,3 @@
+Artwork in this folder (waves video, turntable deck and arm, blob, backgrounds, app logos, Hall of Heroes images and list) comes from halo-tv
+by Kartik Modi and Gathin: https://github.com/kartik-modi/halo-tv
+Used under the MIT License (see LICENSE). Spotify logo from Simple Icons (CC0).

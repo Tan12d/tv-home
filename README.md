@@ -15,7 +15,7 @@ Plain HTML, CSS and JavaScript. No framework, no build step, no ads, no tracking
 - **StandBy** (Green): a large clock on black for the night, with several faces.
 - **Tonight**: a retro genre dial. Each turn brings one pick, six series and six films, and opens the app it streams on. Marvel and DC modes list the heroes' films.
 - **Jarvis** (Blue): ask in your own words. It opens apps, plays music, sets timers and reminders, changes the volume, switches profiles and answers questions out loud.
-- **Phone remote**: scan the QR code on the TV for a touch remote, music controls, Jarvis by voice or typing, and notes that appear on the TV. Nothing to install on the phone.
+- **Phone remote**: scan the QR code on the TV for a touch remote, music controls, Jarvis by voice or typing, and notes that appear on the TV. Nothing to install on the phone. Its code lives in its own repo, [tv-remote](https://github.com/Tan12d/tv-remote).
 - **Control Center** (Red): Night Shift, themes, backgrounds, profiles and voice replies.
 
 | Ambient | Tonight |

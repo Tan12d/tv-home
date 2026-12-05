@@ -11,3 +11,5 @@ app/music/*.mp3
 .claude/settings.local.json
 # Has its own repo (tv-remote)
 phone/
+# Launch reel renders
+brag-output/
